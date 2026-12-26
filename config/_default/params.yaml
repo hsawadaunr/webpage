@@ -20,8 +20,9 @@ twitter: ''
 
 # Contact (edit or remove options as required)
 
-email: hsawada@unr.edu
-phone: 775-784-6772
+# The homepage Contact widget displays the email address and phone number as plain text.
+email: ''
+phone: ''
 address:
   street: 1664 N.Virginia St, MS0220
   city: Reno

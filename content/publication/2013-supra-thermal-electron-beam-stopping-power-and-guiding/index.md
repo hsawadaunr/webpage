@@ -1,0 +1,30 @@
+---
+title: "Supra-thermal electron beam stopping power and guiding in dense plasmas"
+authors:
+- "JOÃO JORGE SANTOS"
+- "D. BATANI"
+- "S. D. BATON"
+- "F. N. BEG"
+- "T. CECCOTTI"
+- "A. DEBAYLE"
+- "F. DORCHIES"
+- "J.-L. FEUGEAS"
+- "C. FOURMENT"
+- "L. GREMILLET"
+- "J. J. HONRUBIA"
+- "S. HULIN"
+- "A. MORACE"
+- "P. NICOLAÏ"
+- "F. PÉREZ"
+- admin
+- "H.-P. SCHLENVOIGT"
+- "V. T. TIKHONCHUK"
+- "X. VAISSEAU"
+- "B. VAUZOUR"
+- "M. WEI"
+date: "2013-03-18"
+publishDate: "2013-03-18"
+publication_types: ["2"]
+publication: "In Journal of Plasma Physics"
+doi: "10.1017/s0022377813000305"
+---

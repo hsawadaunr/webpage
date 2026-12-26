@@ -6,7 +6,26 @@ title: "Spatiotemporal dynamics of fast electron heating in solid-density matter
 # and it will be replaced with their full name and linked to their profile.
 authors:
 - admin
-# - et al.
+- "T. Yabuuchi"
+- "N. Higashi"
+- "T. Iwasaki"
+- "K. Kawasaki"
+- "Y. Maeda"
+- "T. Izumi"
+- "Y. Nakagawa"
+- "K. Shigemori"
+- "Y. Sakawa"
+- "C. B. Curry"
+- "M. Frost"
+- "N. Iwata"
+- "T. Ogitsu"
+- "K. Sueda"
+- "T. Togashi"
+- "S. X. Hu"
+- "S. H. Glenzer"
+- "A. J. Kemp"
+- "Y. Ping"
+- "Y. Sentoku"
 
 # Author notes (optional)
 #author_notes:

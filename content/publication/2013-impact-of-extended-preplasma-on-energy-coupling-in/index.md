@@ -1,0 +1,32 @@
+---
+title: "Impact of extended preplasma on energy coupling in kilojoule energy relativistic laser interaction with cone wire targets relevant to fast ignition"
+authors:
+- "T Yabuuchi"
+- "R Mishra"
+- "C McGuffey"
+- "B Qiao"
+- "M S Wei"
+- admin
+- "Y Sentoku"
+- "T Ma"
+- "D P Higginson"
+- "K U Akli"
+- "D Batani"
+- "H Chen"
+- "L A Gizzi"
+- "M H Key"
+- "A J Mackinnon"
+- "H S McLean"
+- "P A Norreys"
+- "P K Patel"
+- "R B Stephens"
+- "Y Ping"
+- "W Theobald"
+- "C Stoeckl"
+- "F N Beg"
+date: "2013-01-25"
+publishDate: "2013-01-25"
+publication_types: ["2"]
+publication: "In New Journal of Physics"
+doi: "10.1088/1367-2630/15/1/015020"
+---

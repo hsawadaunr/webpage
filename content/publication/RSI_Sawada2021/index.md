@@ -6,12 +6,24 @@ title: "2D monochromatic x-ray imaging for beam monitoring of an x-ray free elec
 # and it will be replaced with their full name and linked to their profile.
 authors:
 - admin
-- et al.
-
-# Author notes (optional)
-author_notes:
-- "Equal contribution"
-- "Equal contribution"
+- "J. Trzaska"
+- "C. B. Curry"
+- "M. Gauthier"
+- "L. B. Fletcher"
+- "S. Jiang"
+- "H. J. Lee"
+- "E. C. Galtier"
+- "E. Cunningham"
+- "G. Dyer"
+- "T. S. Daykin"
+- "L. Chen"
+- "C. Salinas"
+- "G. D. Glenn"
+- "M. Frost"
+- "S. H. Glenzer"
+- "Y. Ping"
+- "A. J. Kemp"
+- "Y. Sentoku"
 
 # date: "2021-01-22T00:00:00Z"
 date: "2021-01-22"

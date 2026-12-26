@@ -1,0 +1,31 @@
+---
+title: "Collimated Propagation of Fast Electron Beams Accelerated by High-Contrast Laser Pulses in Highly Resistive Shocked Carbon"
+authors:
+- "X. Vaisseau"
+- "A. Morace"
+- "M. Touati"
+- "M. Nakatsutsumi"
+- "S. D. Baton"
+- "S. Hulin"
+- "Ph. Nicolaï"
+- "R. Nuter"
+- "D. Batani"
+- "F. N. Beg"
+- "J. Breil"
+- "R. Fedosejevs"
+- "J.-L. Feugeas"
+- "P. Forestier-Colleoni"
+- "C. Fourment"
+- "S. Fujioka"
+- "L. Giuffrida"
+- "S. Kerr"
+- "H. S. McLean"
+- admin
+- "V. T. Tikhonchuk"
+- "J. J. Santos"
+date: "2017-05-19"
+publishDate: "2017-05-19"
+publication_types: ["2"]
+publication: "In Physical Review Letters"
+doi: "10.1103/physrevlett.118.205001"
+---

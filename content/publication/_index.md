@@ -14,3 +14,7 @@ header:
   caption: ""
   image: ""
 ---
+
+[Full publication list on ORCID](https://orcid.org/0000-0002-7972-9894)
+
+Publications from 2012 onward.

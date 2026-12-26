@@ -1,0 +1,30 @@
+---
+title: "Ultrafast plasma dynamics in laser-irradiated nanowire arrays probed with an X-ray free-electron laser"
+authors:
+- "Daisuke Tanaka"
+- admin
+- "Chiharu Nakatsuji"
+- "Sota Matsuura"
+- "Tomoyuki Idesaka"
+- "Takumi Sato"
+- "Takuya Honda"
+- "Ichiro Nishii"
+- "Shun Horimoto"
+- "Yoshiki Takeshima"
+- "Toshihiro Somekawa"
+- "Toshinori Yabuuchi"
+- "Kohei Miyanishi"
+- "Keiichi Sueda"
+- "Yuichi Inubushi"
+- "Yasuhiko Sentoku"
+- "Tomohiro Shimizu"
+- "Shoso Shingubara"
+- "Norimasa Ozaki"
+- "Kohei Yamanoi"
+- "Keisuke Shigemori"
+date: "2026-04-01"
+publishDate: "2026-04-01"
+publication_types: ["2"]
+publication: "In Scientific Reports"
+doi: "10.1038/s41598-026-47126-0"
+---

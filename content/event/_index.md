@@ -1,5 +1,8 @@
 ---
-title: Recent & Upcoming Talks
+title: Talks
+url: /talks/
+aliases:
+  - /event/
 cms_exclude: true
 
 # View.

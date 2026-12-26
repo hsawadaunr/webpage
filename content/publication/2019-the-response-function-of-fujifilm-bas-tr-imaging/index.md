@@ -1,0 +1,30 @@
+---
+title: "The response function of Fujifilm BAS-TR imaging plates to laser-accelerated titanium ions"
+authors:
+- "J. Strehlow"
+- "P. Forestier-Colleoni"
+- "C. McGuffey"
+- "M. Bailly-Grandvaux"
+- "T. S. Daykin"
+- "E. McCary"
+- "J. Peebles"
+- "G. Revet"
+- "S. Zhang"
+- "T. Ditmire"
+- "M. Donovan"
+- "G. Dyer"
+- "J. Fuchs"
+- "E. W. Gaul"
+- "D. P. Higginson"
+- "G. E. Kemp"
+- "M. Martinez"
+- "H. S. McLean"
+- "M. Spinks"
+- admin
+- "F. N. Beg"
+date: "2019-08-08"
+publishDate: "2019-08-08"
+publication_types: ["2"]
+publication: "In Review of Scientific Instruments"
+doi: "10.1063/1.5109783"
+---

@@ -6,12 +6,25 @@ title: "Ultrafast time-resolved 2D imaging of laser-driven fast electron transpo
 # and it will be replaced with their full name and linked to their profile.
 authors:
 - admin
-- et al.
-
-# Author notes (optional)
-author_notes:
-- "Equal contribution"
-- "Equal contribution"
+- "T. Yabuuchi"
+- "N. Higashi"
+- "T. Iwasaki"
+- "K. Kawasaki"
+- "Y. Maeda"
+- "T. Izumi"
+- "Y. Nakagawa"
+- "K. Shigemori"
+- "Y. Sakawa"
+- "C. B. Curry"
+- "M. Frost"
+- "N. Iwata"
+- "T. Ogitsu"
+- "K. Sueda"
+- "T. Togashi"
+- "S. H. Glenzer"
+- "A. J. Kemp"
+- "Y. Ping"
+- "Y. Sentoku"
 
 # date: "2021-01-22T00:00:00Z"
 date: "2023-03-24"

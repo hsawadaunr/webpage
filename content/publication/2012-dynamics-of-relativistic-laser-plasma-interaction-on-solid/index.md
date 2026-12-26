@@ -1,0 +1,30 @@
+---
+title: "Dynamics of Relativistic Laser-Plasma Interaction on Solid Targets"
+authors:
+- "Y. Ping"
+- "A. J. Kemp"
+- "L. Divol"
+- "M. H. Key"
+- "P. K. Patel"
+- "K. U. Akli"
+- "F. N. Beg"
+- "S. Chawla"
+- "C. D. Chen"
+- "R. R. Freeman"
+- "D. Hey"
+- "D. P. Higginson"
+- "L. C. Jarrott"
+- "G. E. Kemp"
+- "A. Link"
+- "H. S. McLean"
+- admin
+- "R. B. Stephens"
+- "D. Turnbull"
+- "B. Westover"
+- "S. C. Wilks"
+date: "2012-10-05"
+publishDate: "2012-10-05"
+publication_types: ["2"]
+publication: "In Physical Review Letters"
+doi: "10.1103/physrevlett.109.145006"
+---

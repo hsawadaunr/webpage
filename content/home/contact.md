@@ -13,18 +13,21 @@ title: Contact
 subtitle:
 
 content:
-  # Automatically link email and phone or display as text?
-  autolink: true
-  
-  # Email form provider
+  # Leave the provider empty to hide the contact form.
   form:
-    provider: netlify
-    formspree:
-      id:
-    netlify:
-      # Enable CAPTCHA challenge to reduce spam?
-      captcha: false
-  
+    provider: ''
+
 design:
   columns: '2'
 ---
+
+<ul class="fa-ul mb-0">
+  <li>
+    <i class="fa-li fas fa-envelope fa-2x" aria-hidden="true"></i>
+    <span id="person-email">hsawada at unr.edu</span>
+  </li>
+  <li>
+    <i class="fa-li fas fa-phone fa-2x" aria-hidden="true"></i>
+    <span id="person-telephone">775 784 6772</span>
+  </li>
+</ul>
