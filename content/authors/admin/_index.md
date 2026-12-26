@@ -23,7 +23,7 @@ interests:
 - Generation of relativistic electrons and their applications
 - Ultrafast high energy density physics with an x-ray free electron laser
 - Inertial Confinement Fusion
-- Diagnostics development for High Enegry density Plasma
+- Diagnostics development for high-energy-density plasmas
 
 
 # Education to show in About widget
@@ -80,12 +80,11 @@ email: ""
 highlight_name: false
 ---
 
-Prof. Hiroshi Sawada is an associate professor of physics at the University of Nevada Reno. His research interests include experimental investigation of high intensity, short-pulse laser-matter interaction, generation and characterization of laser-driven charged particlees (relativistic electrons and energetic ions), high energy density physics with an X-ray free electron laser, diagnostics development for high energy density plasmas and inertial fusion energy.
+Prof. Hiroshi Sawada is an associate professor of physics at the University of Nevada, Reno. His research interests include experimental investigation of high-intensity, short-pulse laser–matter interactions, generation and characterization of laser-driven charged particles (relativistic electrons and energetic ions), high-energy-density physics with an X-ray free electron laser, diagnostics development for high-energy-density plasmas, and inertial fusion energy.
 
 Using a sub-picosecond laser Leopard coupled with a pulsed power generator Zebra at the UNR's Zebra Pulsed Power Laboratory, he designs and carries out experimental studies of the creation of warm dense matter in magnetically driven cylindrical compression of a metal wire. 
 
-The complete list of my publications can be found in <a href="https://scholar.google.com/citations?hl=en&user=NyLlvAIAAAAJ&view_op=list_works&sortby=pubdate" target="blank">Google scholar </a> and/or <a href=" https://orcid.org/0000-0002-7972-9894
-" target="blank"> Orcid </a> pages. 
+See my full publication list on [Google Scholar](https://scholar.google.com/citations?hl=en&user=NyLlvAIAAAAJ&view_op=list_works&sortby=pubdate) and [ORCID](https://orcid.org/0000-0002-7972-9894).
 
 ### Research opportunities in my group 
 We welcome prospective students who are eager to learn high-energy-density physics and enjoy conducting experiments. The availability of graduate research assistant positions in my group varies with funding from year to year. Instead of emailing a full CV and research statements, please contact me when you decide to apply for the program at UNR to arrange a Zoom meeting for further consideration. 

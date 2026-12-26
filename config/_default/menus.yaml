@@ -13,6 +13,9 @@ main:
   - name: Projects
     url: '#projects'
     weight: 30
+  - name: "Students' Projects"
+    url: student-projects/
+    weight: 35
   - name: Courses
     url: courses/
     weight: 40

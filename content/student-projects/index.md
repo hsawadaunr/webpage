@@ -1,40 +1,16 @@
 ---
-title: Student Research projects
+title: "Students' Projects"
 summary: List of student projects
+aliases:
+  - /project/student_projects/
 tags:
 - senior theses
 - Ph.D thesis
 - MS thesis
 
 date: "2025-12-23T00:00:00Z"
-
-weight: 5
-# Optional external URL for project (replaces project detail page).
-external_link: ""
-
-image:
-  caption: Photo by rawpixel on Unsplash
-  focal_point: Smart
-
-#links:
-#- icon: twitter
-#  icon_pack: fab
-#  name: Follow
-#  url: https://twitter.com/georgecushen
-url_code: ""
-url_pdf: ""
-url_slides: ""
-url_video: ""
-
-# Slides (optional).
-#   Associate this project with Markdown slides.
-#   Simply enter your slide deck's filename without extension.
-#   E.g. `slides = "example-slides"` references `content/slides/example-slides.md`.
-#   Otherwise, set `slides = ""`.
-# slides: example
 ---
 
-## Student research projects 
 A senior thesis project usually takes at least a year (two semesters). For UNR undergraduate and graduate students who are interested in working with me on projects in high energy density physics and inertial confinement fusion using a high-intensity short-pulse laser, contact to hsawada at unr.edu or walk in my office.
 <hr>
 
